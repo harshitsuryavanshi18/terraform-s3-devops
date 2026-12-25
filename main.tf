@@ -17,7 +17,7 @@ provider "aws" {
   skip_requesting_account_id  = true
 
   endpoints {
-    s3 = "http://localhost:4566"
+s3 = "http://host.docker.internal:4566"
   }
 
   s3_use_path_style = true
